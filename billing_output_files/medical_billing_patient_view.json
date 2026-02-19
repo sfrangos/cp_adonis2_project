@@ -1,0 +1,2174 @@
+{
+  "generated_at_utc": "2026-02-19T22:07:24.776144+00:00",
+  "source_file": "C:\\Users\\Strat\\PycharmProjects\\cp_adonis2_project\\billing_output_files\\medical_billing_consolidated.json",
+  "total_patients": 75,
+  "total_claims": 87,
+  "patients": [
+    {
+      "patient_id": "PT-1020",
+      "patient_name": "Abigail Perez",
+      "date_of_birth": "1994-12-02",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_1694ee52e5a290f2d622",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0020",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0020",
+          "claim_id": "RMG-0020",
+          "service_date": "2026-01-12",
+          "provider_name": "Riverview Medical Group",
+          "department": "Psychiatry",
+          "service_description": "Psychotherapy 45 minutes",
+          "claim_status": "Pending",
+          "charge_amount": 220.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 70.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1021",
+      "patient_name": "Alexander Green",
+      "date_of_birth": "1977-11-10",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_7e879dff9debfd13f9bf",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0021",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0021",
+          "claim_id": "RMG-0021",
+          "service_date": "2026-01-13",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urology",
+          "service_description": "Urinalysis automated",
+          "claim_status": "Pending",
+          "charge_amount": 42.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 14.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3007",
+      "patient_name": "Alyssa Ford",
+      "date_of_birth": "1985-08-23",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_f490fb46b9309a63bc21",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0007",
+          "claim_id": "SVP-0007",
+          "service_date": "2026-03-21",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Neurology",
+          "service_description": "Tension headache follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 229.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 59.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1014",
+      "patient_name": "Amelia Robinson",
+      "date_of_birth": "1986-09-09",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_c00d8fc15d36e682cbc3",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0014",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0014",
+          "claim_id": "RMG-0014",
+          "service_date": "2026-01-09",
+          "provider_name": "Riverview Medical Group",
+          "department": "Endocrinology",
+          "service_description": "Hemoglobin A1c test",
+          "claim_status": "Pending",
+          "charge_amount": 88.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 26.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1047",
+      "patient_name": "Andrew Powell",
+      "date_of_birth": "1992-05-03",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_ed75c39d432d948e6716",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0047",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0047",
+          "claim_id": "RMG-0047",
+          "service_date": "2026-01-26",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Physical therapy evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 145.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 43.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1043",
+      "patient_name": "Anthony Ross",
+      "date_of_birth": "1971-11-23",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_6734e018f4c9df8669eb",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0043",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0043",
+          "claim_id": "RMG-0043",
+          "service_date": "2026-01-24",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Holter monitor hookup and recording",
+          "claim_status": "Pending",
+          "charge_amount": 470.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 122.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1034",
+      "patient_name": "Aria Bailey",
+      "date_of_birth": "1993-10-02",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_2f3449b8484d458b8d43",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0034",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0034",
+          "claim_id": "RMG-0034",
+          "service_date": "2026-01-19",
+          "provider_name": "Riverview Medical Group",
+          "department": "Dermatology",
+          "service_description": "Skin biopsy single lesion",
+          "claim_status": "Pending",
+          "charge_amount": 295.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 75.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2001",
+      "patient_name": "Ariana Mills",
+      "date_of_birth": "1993-01-17",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_409b66a89c90691e6e6a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0063",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0063",
+          "claim_id": "RMG-0063",
+          "service_date": "2026-03-10",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "New patient preventive exam",
+          "claim_status": "Pending",
+          "charge_amount": 262.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 66.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1006",
+      "patient_name": "Ava Thompson",
+      "date_of_birth": "1988-09-14",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_7d46567aa4563b80a81c",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0006",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0080",
+          "claim_id": "RMG-0080",
+          "service_date": "2026-01-05",
+          "provider_name": "Riverview Medical Group",
+          "department": "Dermatology",
+          "service_description": "Skin lesion destruction",
+          "claim_status": "Pending",
+          "charge_amount": 240.0,
+          "insurance_paid": 90.0,
+          "patient_responsibility": 60.0
+        },
+        {
+          "internal_billing_id": "mbid_c3932827c2396696db8a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0056",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0092",
+          "claim_id": "RMG-0092",
+          "service_date": "2026-03-05",
+          "provider_name": "Riverview Medical Group",
+          "department": "Dermatology",
+          "service_description": "Atopic dermatitis management",
+          "claim_status": "Pending",
+          "charge_amount": 214.0,
+          "insurance_paid": 78.0,
+          "patient_responsibility": 58.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1042",
+      "patient_name": "Avery Price",
+      "date_of_birth": "1984-02-14",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_aca1b20cf3c4420aeda5",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0042",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0042",
+          "claim_id": "RMG-0042",
+          "service_date": "2026-01-23",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Hypertension follow-up visit",
+          "claim_status": "Pending",
+          "charge_amount": 198.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 52.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1013",
+      "patient_name": "Benjamin Scott",
+      "date_of_birth": "1970-01-21",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_e7e88c3013ef9789e40f",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0013",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0013",
+          "claim_id": "RMG-0013",
+          "service_date": "2026-01-09",
+          "provider_name": "Riverview Medical Group",
+          "department": "Gastroenterology",
+          "service_description": "Office visit established patient",
+          "claim_status": "Pending",
+          "charge_amount": 215.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 55.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2002",
+      "patient_name": "Brandon Pike",
+      "date_of_birth": "1986-04-06",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_d29545e9cdc49556c1d7",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0064",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0064",
+          "claim_id": "RMG-0064",
+          "service_date": "2026-03-10",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urgent Care",
+          "service_description": "Acute otitis media visit",
+          "claim_status": "Pending",
+          "charge_amount": 170.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 47.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3002",
+      "patient_name": "Calvin Rhodes",
+      "date_of_birth": "1976-09-02",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_a015469c4b23b3cf918a",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0002",
+          "claim_id": "SVP-0002",
+          "service_date": "2026-03-18",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Cardiology",
+          "service_description": "Palpitations diagnostic consult",
+          "claim_status": "Pending",
+          "charge_amount": 392.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 98.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2003",
+      "patient_name": "Celine Brooks",
+      "date_of_birth": "1979-09-28",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_ab79db5e5bb4e3c26fec",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0065",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0065",
+          "claim_id": "RMG-0065",
+          "service_date": "2026-03-11",
+          "provider_name": "Riverview Medical Group",
+          "department": "Endocrinology",
+          "service_description": "New patient thyroid evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 308.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 82.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1012",
+      "patient_name": "Charlotte Adams",
+      "date_of_birth": "2004-04-28",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_b44190cfbfd116c35c4c",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0012",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0086",
+          "claim_id": "RMG-0086",
+          "service_date": "2026-01-08",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pediatrics",
+          "service_description": "Immunization administration",
+          "claim_status": "Pending",
+          "charge_amount": 72.0,
+          "insurance_paid": 26.0,
+          "patient_responsibility": 20.0
+        },
+        {
+          "internal_billing_id": "mbid_2cf760255afd0fdeb8ef",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0062",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0098",
+          "claim_id": "RMG-0098",
+          "service_date": "2026-03-08",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pediatrics",
+          "service_description": "Allergic rhinitis follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 152.0,
+          "insurance_paid": 54.0,
+          "patient_responsibility": 44.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1028",
+      "patient_name": "Chloe Torres",
+      "date_of_birth": "1985-11-27",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_53055dcc6ecaab265447",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0028",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0028",
+          "claim_id": "RMG-0028",
+          "service_date": "2026-01-16",
+          "provider_name": "Riverview Medical Group",
+          "department": "OB-GYN",
+          "service_description": "Pelvic ultrasound complete",
+          "claim_status": "Pending",
+          "charge_amount": 345.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 87.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1045",
+      "patient_name": "Christopher Diaz",
+      "date_of_birth": "1960-07-06",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_51531b4ac37b2a4c5866",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0045",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0045",
+          "claim_id": "RMG-0045",
+          "service_date": "2026-01-25",
+          "provider_name": "Riverview Medical Group",
+          "department": "Oncology",
+          "service_description": "Follow-up oncology visit",
+          "claim_status": "Pending",
+          "charge_amount": 285.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 80.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1023",
+      "patient_name": "Daniel Gonzalez",
+      "date_of_birth": "1968-06-29",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_0bb6790bdba1f3cb28d4",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0023",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0023",
+          "claim_id": "RMG-0023",
+          "service_date": "2026-01-14",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Echocardiography complete",
+          "claim_status": "Pending",
+          "charge_amount": 675.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 175.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2004",
+      "patient_name": "Darius Holmes",
+      "date_of_birth": "1968-12-03",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_d1f4b67c2df153f8c053",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0066",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0066",
+          "claim_id": "RMG-0066",
+          "service_date": "2026-03-11",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Chest discomfort workup",
+          "claim_status": "Pending",
+          "charge_amount": 352.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 94.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1029",
+      "patient_name": "David Flores",
+      "date_of_birth": "1959-12-16",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_2160e6242ed7984b74f3",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0029",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0029",
+          "claim_id": "RMG-0029",
+          "service_date": "2026-01-17",
+          "provider_name": "Riverview Medical Group",
+          "department": "Oncology",
+          "service_description": "Chemotherapy administration",
+          "claim_status": "Pending",
+          "charge_amount": 980.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 250.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3004",
+      "patient_name": "Diego Hall",
+      "date_of_birth": "1982-12-19",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_af02f34044f868f0c874",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0004",
+          "claim_id": "SVP-0004",
+          "service_date": "2026-03-19",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Orthopedics",
+          "service_description": "Rotator cuff pain evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 236.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 61.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1015",
+      "patient_name": "Elijah King",
+      "date_of_birth": "1999-03-31",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_5c635a11b6d0218f825d",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0015",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0015",
+          "claim_id": "RMG-0015",
+          "service_date": "2026-01-10",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urgent Care",
+          "service_description": "Rapid strep test",
+          "claim_status": "Pending",
+          "charge_amount": 69.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 21.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2005",
+      "patient_name": "Elise Turner",
+      "date_of_birth": "1998-08-13",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_d4c3608efebd294a4a04",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0067",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0067",
+          "claim_id": "RMG-0067",
+          "service_date": "2026-03-12",
+          "provider_name": "Riverview Medical Group",
+          "department": "Dermatology",
+          "service_description": "New patient eczema consultation",
+          "claim_status": "Pending",
+          "charge_amount": 208.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 58.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1022",
+      "patient_name": "Ella Baker",
+      "date_of_birth": "1989-01-05",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_f945603ebb74bf3bd350",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0022",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0022",
+          "claim_id": "RMG-0022",
+          "service_date": "2026-01-13",
+          "provider_name": "Riverview Medical Group",
+          "department": "Neurology",
+          "service_description": "Nerve conduction study",
+          "claim_status": "Pending",
+          "charge_amount": 430.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 112.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1008",
+      "patient_name": "Emma Lewis",
+      "date_of_birth": "1996-05-22",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_066b7da8cedc81517134",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0008",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0082",
+          "claim_id": "RMG-0082",
+          "service_date": "2026-01-06",
+          "provider_name": "Riverview Medical Group",
+          "department": "OB-GYN",
+          "service_description": "Preventive medicine evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 260.0,
+          "insurance_paid": 164.0,
+          "patient_responsibility": 55.0
+        },
+        {
+          "internal_billing_id": "mbid_bb9c37cd4e1302ace7bb",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0058",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0094",
+          "claim_id": "RMG-0094",
+          "service_date": "2026-03-06",
+          "provider_name": "Riverview Medical Group",
+          "department": "OB-GYN",
+          "service_description": "PCOS follow-up consultation",
+          "claim_status": "Complete",
+          "charge_amount": 228.0,
+          "insurance_paid": 168.0,
+          "patient_responsibility": 60.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1005",
+      "patient_name": "Ethan Brooks",
+      "date_of_birth": "2001-10-30",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_2b901dcd534293a1b5dd",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0005",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0079",
+          "claim_id": "RMG-0079",
+          "service_date": "2026-01-05",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urgent Care",
+          "service_description": "New patient office visit",
+          "claim_status": "Complete",
+          "charge_amount": 195.0,
+          "insurance_paid": 140.0,
+          "patient_responsibility": 55.0
+        },
+        {
+          "internal_billing_id": "mbid_9b3795b9e7908f3d19ea",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0055",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0091",
+          "claim_id": "RMG-0091",
+          "service_date": "2026-03-05",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urgent Care",
+          "service_description": "Ankle sprain follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 176.0,
+          "insurance_paid": 101.6,
+          "patient_responsibility": 49.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3008",
+      "patient_name": "Evan Park",
+      "date_of_birth": "2002-11-11",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_823a1ccbe8bfb41ff107",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0008",
+          "claim_id": "SVP-0008",
+          "service_date": "2026-03-21",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Urgent Care",
+          "service_description": "Acute bronchitis visit",
+          "claim_status": "Pending",
+          "charge_amount": 174.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 48.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1018",
+      "patient_name": "Evelyn Young",
+      "date_of_birth": "1958-08-27",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_44930827453376122a01",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0018",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0018",
+          "claim_id": "RMG-0018",
+          "service_date": "2026-01-11",
+          "provider_name": "Riverview Medical Group",
+          "department": "Radiology",
+          "service_description": "Bone density study",
+          "claim_status": "Pending",
+          "charge_amount": 265.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 67.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2006",
+      "patient_name": "Felix Norris",
+      "date_of_birth": "1981-06-24",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_441267f4dbf08f8a227f",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0068",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0068",
+          "claim_id": "RMG-0068",
+          "service_date": "2026-03-12",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pulmonology",
+          "service_description": "Chronic cough evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 296.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 78.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1031",
+      "patient_name": "Gabriel Reed",
+      "date_of_birth": "1974-04-24",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_aa353e1378963ba5b50a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0031",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0031",
+          "claim_id": "RMG-0031",
+          "service_date": "2026-01-18",
+          "provider_name": "Riverview Medical Group",
+          "department": "General Surgery",
+          "service_description": "Post-op follow-up visit",
+          "claim_status": "Pending",
+          "charge_amount": 95.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 27.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2007",
+      "patient_name": "Gia Wallace",
+      "date_of_birth": "1995-10-05",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_c978c34cc388cb52647d",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0069",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0069",
+          "claim_id": "RMG-0069",
+          "service_date": "2026-03-13",
+          "provider_name": "Riverview Medical Group",
+          "department": "OB-GYN",
+          "service_description": "Prenatal intake visit",
+          "claim_status": "Pending",
+          "charge_amount": 312.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 80.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1026",
+      "patient_name": "Grace Ramirez",
+      "date_of_birth": "1972-03-01",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_97cf160f2564ffd11ace",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0026",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0026",
+          "claim_id": "RMG-0026",
+          "service_date": "2026-01-15",
+          "provider_name": "Riverview Medical Group",
+          "department": "Nephrology",
+          "service_description": "Kidney function panel",
+          "claim_status": "Pending",
+          "charge_amount": 115.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 33.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3006",
+      "patient_name": "Grant Meyer",
+      "date_of_birth": "1969-02-07",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_c546f3db6ded6aa8c870",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0006",
+          "claim_id": "SVP-0006",
+          "service_date": "2026-03-20",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Pulmonology",
+          "service_description": "Shortness of breath workup",
+          "claim_status": "Pending",
+          "charge_amount": 188.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 52.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1032",
+      "patient_name": "Hannah Cook",
+      "date_of_birth": "1987-01-13",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_dbcb5921db1ca1599741",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0032",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0032",
+          "claim_id": "RMG-0032",
+          "service_date": "2026-01-18",
+          "provider_name": "Riverview Medical Group",
+          "department": "Endocrinology",
+          "service_description": "Thyroid stimulating hormone test",
+          "claim_status": "Pending",
+          "charge_amount": 79.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 23.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1016",
+      "patient_name": "Harper Wright",
+      "date_of_birth": "1973-10-12",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_9abe5b4fcdd7c6d731bc",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0016",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0016",
+          "claim_id": "RMG-0016",
+          "service_date": "2026-01-10",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pulmonology",
+          "service_description": "Spirometry",
+          "claim_status": "Pending",
+          "charge_amount": 145.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 41.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2008",
+      "patient_name": "Hector Dean",
+      "date_of_birth": "1972-11-19",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_12bfeaa2ed9df1ea6390",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0070",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0070",
+          "claim_id": "RMG-0070",
+          "service_date": "2026-03-13",
+          "provider_name": "Riverview Medical Group",
+          "department": "Neurology",
+          "service_description": "Tremor initial evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 366.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 98.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1019",
+      "patient_name": "Henry Martinez",
+      "date_of_birth": "1981-02-06",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_ae4feb0d54647f3f4042",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0019",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0019",
+          "claim_id": "RMG-0019",
+          "service_date": "2026-01-12",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Tobacco cessation counseling",
+          "claim_status": "Pending",
+          "charge_amount": 80.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 25.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1041",
+      "patient_name": "Isaac Ramirez",
+      "date_of_birth": "1997-09-11",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_88a5a6d211b17bf51bfc",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0041",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0041",
+          "claim_id": "RMG-0041",
+          "service_date": "2026-01-23",
+          "provider_name": "Riverview Medical Group",
+          "department": "Urgent Care",
+          "service_description": "Laceration repair simple",
+          "claim_status": "Pending",
+          "charge_amount": 360.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 92.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2009",
+      "patient_name": "Isla Kemp",
+      "date_of_birth": "2000-05-30",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_43b9ed56c7c708c47b62",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0071",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0071",
+          "claim_id": "RMG-0071",
+          "service_date": "2026-03-14",
+          "provider_name": "Riverview Medical Group",
+          "department": "Psychiatry",
+          "service_description": "Anxiety intake assessment",
+          "claim_status": "Pending",
+          "charge_amount": 325.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 87.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3009",
+      "patient_name": "Ivy Carter",
+      "date_of_birth": "1997-03-09",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_ce5747505885f1a09731",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0009",
+          "claim_id": "SVP-0009",
+          "service_date": "2026-03-22",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Endocrinology",
+          "service_description": "Prediabetes intake consultation",
+          "claim_status": "Pending",
+          "charge_amount": 274.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 70.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1033",
+      "patient_name": "Jack Murphy",
+      "date_of_birth": "1966-07-08",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_1a509d385b58b33eca66",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0033",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0033",
+          "claim_id": "RMG-0033",
+          "service_date": "2026-01-19",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pulmonology",
+          "service_description": "Bronchodilator responsiveness spirometry",
+          "claim_status": "Pending",
+          "charge_amount": 188.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 50.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1001",
+      "patient_name": "James Carter",
+      "date_of_birth": "1984-03-12",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_54cbb0651289da78cac9",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0001",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0075",
+          "claim_id": "RMG-0075",
+          "service_date": "2026-01-03",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Established patient office visit",
+          "claim_status": "Pending",
+          "charge_amount": 165.0,
+          "insurance_paid": 78.0,
+          "patient_responsibility": 45.0
+        },
+        {
+          "internal_billing_id": "mbid_0a26791be83b61a8b63f",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0051",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0087",
+          "claim_id": "RMG-0087",
+          "service_date": "2026-03-03",
+          "provider_name": "Riverview Medical Group",
+          "department": "Physical Medicine",
+          "service_description": "Shoulder pain evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 225.0,
+          "insurance_paid": 107.25,
+          "patient_responsibility": 60.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2010",
+      "patient_name": "Jasper Lane",
+      "date_of_birth": "1989-03-15",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_eb4c2c49e1401646b13a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0072",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0072",
+          "claim_id": "RMG-0072",
+          "service_date": "2026-03-14",
+          "provider_name": "Riverview Medical Group",
+          "department": "Gastroenterology",
+          "service_description": "Abdominal pain consultation",
+          "claim_status": "Pending",
+          "charge_amount": 284.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 78.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1027",
+      "patient_name": "Joseph Evans",
+      "date_of_birth": "1991-07-19",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_3a183a027340b3975ceb",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0027",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0027",
+          "claim_id": "RMG-0027",
+          "service_date": "2026-01-16",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Knee X-ray three views",
+          "claim_status": "Pending",
+          "charge_amount": 205.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 53.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1039",
+      "patient_name": "Julian Peterson",
+      "date_of_birth": "1965-01-30",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_87edafc0ddc95545593c",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0039",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0039",
+          "claim_id": "RMG-0039",
+          "service_date": "2026-01-22",
+          "provider_name": "Riverview Medical Group",
+          "department": "Nephrology",
+          "service_description": "Urine microalbumin test",
+          "claim_status": "Pending",
+          "charge_amount": 64.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 21.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2011",
+      "patient_name": "Kyla Ross",
+      "date_of_birth": "1991-07-09",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_0105875ed656b5f9ecea",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0073",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0073",
+          "claim_id": "RMG-0073",
+          "service_date": "2026-03-15",
+          "provider_name": "Riverview Medical Group",
+          "department": "Nephrology",
+          "service_description": "Microscopic hematuria follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 232.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 62.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1040",
+      "patient_name": "Layla Gray",
+      "date_of_birth": "1979-06-22",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_43f379479d2b8594bfde",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0040",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0040",
+          "claim_id": "RMG-0040",
+          "service_date": "2026-01-22",
+          "provider_name": "Riverview Medical Group",
+          "department": "Gastroenterology",
+          "service_description": "Colonoscopy screening",
+          "claim_status": "Pending",
+          "charge_amount": 890.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 230.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3005",
+      "patient_name": "Leah Vaughn",
+      "date_of_birth": "1990-06-10",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_1feec6512ef59151acbc",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0005",
+          "claim_id": "SVP-0005",
+          "service_date": "2026-03-20",
+          "provider_name": "Summit Valley Physicians",
+          "department": "OB-GYN",
+          "service_description": "Prenatal follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 214.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 54.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1009",
+      "patient_name": "Liam Johnson",
+      "date_of_birth": "1982-12-11",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_ef8e40d5267d145d5252",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0009",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0083",
+          "claim_id": "RMG-0083",
+          "service_date": "2026-01-07",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Venipuncture",
+          "claim_status": "Pending",
+          "charge_amount": 35.0,
+          "insurance_paid": 12.0,
+          "patient_responsibility": 11.0
+        },
+        {
+          "internal_billing_id": "mbid_d52ff7cf6b1a39d48b95",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0059",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0095",
+          "claim_id": "RMG-0095",
+          "service_date": "2026-03-07",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Prediabetes counseling session",
+          "claim_status": "Pending",
+          "charge_amount": 118.0,
+          "insurance_paid": 42.0,
+          "patient_responsibility": 34.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1030",
+      "patient_name": "Lily Morris",
+      "date_of_birth": "1998-06-10",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_d9d32ab9da0b8ed17a67",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0030",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0030",
+          "claim_id": "RMG-0030",
+          "service_date": "2026-01-17",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pediatrics",
+          "service_description": "Well child visit",
+          "claim_status": "Pending",
+          "charge_amount": 170.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 45.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-2012",
+      "patient_name": "Luca Bryant",
+      "date_of_birth": "1977-02-21",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_f29790755681e6e42c2b",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0074",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_040000.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0074",
+          "claim_id": "RMG-0074",
+          "service_date": "2026-03-15",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Wrist pain initial evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 214.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 58.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1017",
+      "patient_name": "Lucas Hall",
+      "date_of_birth": "1961-05-15",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_4e8f17181b2f424e4a32",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0017",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0017",
+          "claim_id": "RMG-0017",
+          "service_date": "2026-01-11",
+          "provider_name": "Riverview Medical Group",
+          "department": "Ophthalmology",
+          "service_description": "Eye exam comprehensive",
+          "claim_status": "Pending",
+          "charge_amount": 180.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 50.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1025",
+      "patient_name": "Matthew Carter",
+      "date_of_birth": "1983-04-07",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_80b8bcdfbee682fdba4a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0025",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0025",
+          "claim_id": "RMG-0025",
+          "service_date": "2026-01-15",
+          "provider_name": "Riverview Medical Group",
+          "department": "Family Medicine",
+          "service_description": "Annual wellness visit",
+          "claim_status": "Pending",
+          "charge_amount": 235.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 60.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1010",
+      "patient_name": "Mia Hernandez",
+      "date_of_birth": "1990-08-03",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_66847ff41fd1d9737907",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0010",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0084",
+          "claim_id": "RMG-0084",
+          "service_date": "2026-01-07",
+          "provider_name": "Riverview Medical Group",
+          "department": "Neurology",
+          "service_description": "Office consultation",
+          "claim_status": "Complete",
+          "charge_amount": 395.0,
+          "insurance_paid": 290.0,
+          "patient_responsibility": 105.0
+        },
+        {
+          "internal_billing_id": "mbid_e8f5ecf8aadeef2c9c88",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0060",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0096",
+          "claim_id": "RMG-0096",
+          "service_date": "2026-03-07",
+          "provider_name": "Riverview Medical Group",
+          "department": "Neurology",
+          "service_description": "Cluster headache assessment",
+          "claim_status": "Pending",
+          "charge_amount": 284.0,
+          "insurance_paid": 133.9,
+          "patient_responsibility": 78.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1003",
+      "patient_name": "Michael Rivera",
+      "date_of_birth": "1978-11-04",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_3effa532b64e06b82574",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0003",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0077",
+          "claim_id": "RMG-0077",
+          "service_date": "2026-01-04",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Electrocardiogram routine ECG",
+          "claim_status": "Pending",
+          "charge_amount": 210.0,
+          "insurance_paid": 79.0,
+          "patient_responsibility": 52.0
+        },
+        {
+          "internal_billing_id": "mbid_58e24b83ac0c5ad140ca",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0053",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0089",
+          "claim_id": "RMG-0089",
+          "service_date": "2026-03-04",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Hypertension medication adjustment",
+          "claim_status": "Complete",
+          "charge_amount": 238.0,
+          "insurance_paid": 176.0,
+          "patient_responsibility": 62.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3003",
+      "patient_name": "Mila Sutton",
+      "date_of_birth": "1994-04-28",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_d402232014e051acd850",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0003",
+          "claim_id": "SVP-0003",
+          "service_date": "2026-03-19",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Dermatology",
+          "service_description": "Eczema flare follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 168.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 47.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1048",
+      "patient_name": "Natalie Long",
+      "date_of_birth": "1976-03-15",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_8603779f08110c962aa0",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0048",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0048",
+          "claim_id": "RMG-0048",
+          "service_date": "2026-01-26",
+          "provider_name": "Riverview Medical Group",
+          "department": "Endocrinology",
+          "service_description": "Insulin management visit",
+          "claim_status": "Pending",
+          "charge_amount": 205.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 55.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1007",
+      "patient_name": "Noah Wilson",
+      "date_of_birth": "1975-01-08",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_014982e14e593b4aeb6a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0007",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0081",
+          "claim_id": "RMG-0081",
+          "service_date": "2026-01-06",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Joint injection major joint",
+          "claim_status": "Pending",
+          "charge_amount": 310.0,
+          "insurance_paid": 150.8,
+          "patient_responsibility": 78.0
+        },
+        {
+          "internal_billing_id": "mbid_1c214e21de1aaa7e7814",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0057",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0093",
+          "claim_id": "RMG-0093",
+          "service_date": "2026-03-06",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Meniscus injury evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 246.0,
+          "insurance_paid": 117.65,
+          "patient_responsibility": 65.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3010",
+      "patient_name": "Noel Foster",
+      "date_of_birth": "1974-05-30",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_5eee020f97dd47ef1d24",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0010",
+          "claim_id": "SVP-0010",
+          "service_date": "2026-03-22",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Gastroenterology",
+          "service_description": "GERD initial assessment",
+          "claim_status": "Pending",
+          "charge_amount": 265.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 69.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3001",
+      "patient_name": "Nora Ellis",
+      "date_of_birth": "1988-01-14",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_1f9c168cc0e356436a28",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0001",
+          "claim_id": "SVP-0001",
+          "service_date": "2026-03-18",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Primary Care",
+          "service_description": "New patient annual wellness exam",
+          "claim_status": "Pending",
+          "charge_amount": 285.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 71.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1036",
+      "patient_name": "Nora Richardson",
+      "date_of_birth": "1957-05-26",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_0850400f6280ad70e67a",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0036",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0036",
+          "claim_id": "RMG-0036",
+          "service_date": "2026-01-20",
+          "provider_name": "Riverview Medical Group",
+          "department": "Ophthalmology",
+          "service_description": "Glaucoma screening",
+          "claim_status": "Pending",
+          "charge_amount": 210.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 55.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1004",
+      "patient_name": "Olivia Patel",
+      "date_of_birth": "1969-02-19",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_5b75a62ed050a66110ed",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0004",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0078",
+          "claim_id": "RMG-0078",
+          "service_date": "2026-01-04",
+          "provider_name": "Riverview Medical Group",
+          "department": "Radiology",
+          "service_description": "Chest X-ray two views",
+          "claim_status": "Pending",
+          "charge_amount": 185.0,
+          "insurance_paid": 89.7,
+          "patient_responsibility": 47.0
+        },
+        {
+          "internal_billing_id": "mbid_4fe69787bcc0c1f8f636",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0054",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0090",
+          "claim_id": "RMG-0090",
+          "service_date": "2026-03-04",
+          "provider_name": "Riverview Medical Group",
+          "department": "Radiology",
+          "service_description": "Diagnostic abdominal ultrasound",
+          "claim_status": "Pending",
+          "charge_amount": 315.0,
+          "insurance_paid": 153.4,
+          "patient_responsibility": 79.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1103",
+      "patient_name": "Over-allocated Insurance Due",
+      "date_of_birth": "1981-08-15",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_b0efafa8797b73852cc7",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0103",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_050500.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0103",
+          "claim_id": "RMG-0103",
+          "service_date": "2026-04-02",
+          "provider_name": "Riverview Medical Group",
+          "department": "Orthopedics",
+          "service_description": "Knee pain evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 210.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 40.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1037",
+      "patient_name": "Owen Cox",
+      "date_of_birth": "1995-03-17",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_8461b5fcb49e56fc6b88",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0037",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0037",
+          "claim_id": "RMG-0037",
+          "service_date": "2026-01-21",
+          "provider_name": "Riverview Medical Group",
+          "department": "ENT",
+          "service_description": "Audiometry threshold evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 160.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 46.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1050",
+      "patient_name": "Penelope Foster",
+      "date_of_birth": "1955-10-21",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_51c92af4e6e9cf67a90d",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0050",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0050",
+          "claim_id": "RMG-0050",
+          "service_date": "2026-01-27",
+          "provider_name": "Riverview Medical Group",
+          "department": "Internal Medicine",
+          "service_description": "Chronic care management",
+          "claim_status": "Pending",
+          "charge_amount": 125.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 37.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3011",
+      "patient_name": "Riley Monroe",
+      "date_of_birth": "1983-07-16",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_6eda2e9e61d00c55bcad",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0011",
+          "claim_id": "SVP-0011",
+          "service_date": "2026-03-23",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Psychiatry",
+          "service_description": "Generalized anxiety intake",
+          "claim_status": "Pending",
+          "charge_amount": 338.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 89.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1049",
+      "patient_name": "Ryan Hughes",
+      "date_of_birth": "1989-08-08",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_7394c15af5e26448bc3c",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0049",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0049",
+          "claim_id": "RMG-0049",
+          "service_date": "2026-01-27",
+          "provider_name": "Riverview Medical Group",
+          "department": "Dermatology",
+          "service_description": "Acne follow-up visit",
+          "claim_status": "Pending",
+          "charge_amount": 155.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 43.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1035",
+      "patient_name": "Samuel Cooper",
+      "date_of_birth": "1980-08-20",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_a48975700687261e1906",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0035",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0035",
+          "claim_id": "RMG-0035",
+          "service_date": "2026-01-20",
+          "provider_name": "Riverview Medical Group",
+          "department": "Internal Medicine",
+          "service_description": "Lipid panel",
+          "claim_status": "Pending",
+          "charge_amount": 92.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 26.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1024",
+      "patient_name": "Scarlett Nelson",
+      "date_of_birth": "2002-09-18",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_2ffd77859cd738470712",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0024",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0024",
+          "claim_id": "RMG-0024",
+          "service_date": "2026-01-14",
+          "provider_name": "Riverview Medical Group",
+          "department": "ENT",
+          "service_description": "Nasal endoscopy diagnostic",
+          "claim_status": "Pending",
+          "charge_amount": 250.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 66.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1002",
+      "patient_name": "Sophia Nguyen",
+      "date_of_birth": "1992-07-25",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_0930e4ff058845710cc6",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0002",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0076",
+          "claim_id": "RMG-0076",
+          "service_date": "2026-01-03",
+          "provider_name": "Riverview Medical Group",
+          "department": "Internal Medicine",
+          "service_description": "Comprehensive metabolic panel",
+          "claim_status": "Pending",
+          "charge_amount": 98.0,
+          "insurance_paid": 59.2,
+          "patient_responsibility": 24.0
+        },
+        {
+          "internal_billing_id": "mbid_32bb4636864e78cea6e8",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0052",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0088",
+          "claim_id": "RMG-0088",
+          "service_date": "2026-03-03",
+          "provider_name": "Riverview Medical Group",
+          "department": "Women's Health",
+          "service_description": "Contraceptive management follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 168.0,
+          "insurance_paid": 97.6,
+          "patient_responsibility": 46.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1044",
+      "patient_name": "Stella Bennett",
+      "date_of_birth": "2000-04-09",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_93587dc9a70f4baa1c46",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0044",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0044",
+          "claim_id": "RMG-0044",
+          "service_date": "2026-01-24",
+          "provider_name": "Riverview Medical Group",
+          "department": "Pediatrics",
+          "service_description": "Influenza vaccine administration",
+          "claim_status": "Pending",
+          "charge_amount": 58.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 18.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-3012",
+      "patient_name": "Troy Bennett",
+      "date_of_birth": "1966-10-12",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_8965592892ab3c087744",
+          "claim_lifecycle_id": null,
+          "record_version": 1,
+          "source_schema": "schema_svp",
+          "source_file": "medical_billing_entries_NPI-2489013576_20260219_042845.json",
+          "source_native_id_field": "claim_entry_id",
+          "source_native_id": "SVP-0012",
+          "claim_id": "SVP-0012",
+          "service_date": "2026-03-23",
+          "provider_name": "Summit Valley Physicians",
+          "department": "Nephrology",
+          "service_description": "Chronic kidney disease consult",
+          "claim_status": "Pending",
+          "charge_amount": 289.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 75.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1046",
+      "patient_name": "Victoria Sanders",
+      "date_of_birth": "1983-01-27",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_1ab348cace7b9c633b33",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0046",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0046",
+          "claim_id": "RMG-0046",
+          "service_date": "2026-01-25",
+          "provider_name": "Riverview Medical Group",
+          "department": "OB-GYN",
+          "service_description": "Cervical cancer screening Pap smear",
+          "claim_status": "Pending",
+          "charge_amount": 132.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 36.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1011",
+      "patient_name": "William Clark",
+      "date_of_birth": "1963-06-17",
+      "total_claims": 2,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_372874d679026c6c4829",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0011",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0085",
+          "claim_id": "RMG-0085",
+          "service_date": "2026-01-08",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Stress test cardiovascular",
+          "claim_status": "Pending",
+          "charge_amount": 520.0,
+          "insurance_paid": 312.0,
+          "patient_responsibility": 130.0
+        },
+        {
+          "internal_billing_id": "mbid_37082b29c098ce72d685",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0061",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_041831.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0097",
+          "claim_id": "RMG-0097",
+          "service_date": "2026-03-08",
+          "provider_name": "Riverview Medical Group",
+          "department": "Cardiology",
+          "service_description": "Atrial fibrillation follow-up",
+          "claim_status": "Pending",
+          "charge_amount": 242.0,
+          "insurance_paid": 142.4,
+          "patient_responsibility": 64.0
+        }
+      ]
+    },
+    {
+      "patient_id": "PT-1038",
+      "patient_name": "Zoey Ward",
+      "date_of_birth": "1988-12-05",
+      "total_claims": 1,
+      "claims": [
+        {
+          "internal_billing_id": "mbid_24fc753d486938d876d3",
+          "claim_lifecycle_id": "CLM-LIFE-NPI-1376592048-RMG-0038",
+          "record_version": 1,
+          "source_schema": "schema_rmg",
+          "source_file": "medical_billing_entries_NPI-1376592048_20260219_035018.json",
+          "source_native_id_field": "entry_id",
+          "source_native_id": "RMG-0038",
+          "claim_id": "RMG-0038",
+          "service_date": "2026-01-21",
+          "provider_name": "Riverview Medical Group",
+          "department": "Psychiatry",
+          "service_description": "Psychiatric diagnostic evaluation",
+          "claim_status": "Pending",
+          "charge_amount": 275.0,
+          "insurance_paid": 0.0,
+          "patient_responsibility": 77.0
+        }
+      ]
+    }
+  ]
+}
