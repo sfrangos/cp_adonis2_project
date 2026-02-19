@@ -1,7 +1,7 @@
 from db.postgres_connection import postgres_connection
 
 
-def print_all_students() -> None:
+def print_all_patients() -> None:
     query = "SELECT * FROM students;"
 
     with postgres_connection() as conn:
